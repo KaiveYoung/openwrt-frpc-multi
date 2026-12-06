@@ -25,7 +25,7 @@ Use existing syntax, translation, and build tools relevant to the change. Do not
 
 ## Releases
 
-Version `0.3.0` is in development and not yet released. Keep its changes under `Unreleased` until publication. Published packages, if available, belong in [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases); otherwise users must build from source.
+Keep changes for upcoming versions under `Unreleased` until publication. Published packages belong in [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases); unreleased changes must be built from source.
 
 Maintainers use stable tags in the form `vX.Y.Z`, matching `PKG_VERSION` in both package Makefiles. Their `PKG_RELEASE` values must also match. Before tagging, move the version's changes to a dated `## X.Y.Z - YYYY-MM-DD` changelog entry and update installation examples when versions change. The workflow rejects tags without a matching dated entry.
 

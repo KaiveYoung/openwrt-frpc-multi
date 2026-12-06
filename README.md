@@ -6,7 +6,7 @@ An OpenWrt frpc multi-connection manager with a native LuCI interface. Multiple 
 
 Uses upstream [frp](https://github.com/fatedier/frp) without modifying its protocol or binary. This is not an official frp or OpenWrt project.
 
-Source: [KaiveYoung/openwrt-frpc-multi](https://github.com/KaiveYoung/openwrt-frpc-multi). Version **0.3.0 is in development and not yet released**. Check [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases) for published packages; if no release is available, build from source as described below.
+Source: [KaiveYoung/openwrt-frpc-multi](https://github.com/KaiveYoung/openwrt-frpc-multi). Download **0.3.0** packages from [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases/tag/v0.3.0), or build from source as described below.
 
 ## Features
 
@@ -20,7 +20,7 @@ Transport and Proxy type are separate choices: WSS can carry a TCP Proxy. A runn
 
 ## Requirements
 
-The **0.3.0** development version targets **frpc 0.66.0**. The checker rejects other frpc versions; administrators must keep the runtime binary aligned. frpc is not bundled.
+Version **0.3.0** targets **frpc 0.66.0**. The checker rejects other frpc versions; administrators must keep the runtime binary aligned. frpc is not bundled.
 
 Requires OpenWrt with procd/rpcd, Lua 5.1, UCI/ubus Lua bindings, LuCI JSON/nixio libraries, `flock`, and LuCI JavaScript forms. Packages support opkg/IPK and apk/APKv3 formats. Architecture labels `all`/`noarch` do not guarantee firmware compatibility. Compatibility across OpenWrt derivatives, newer dependencies, and every advanced configuration is not guaranteed; SDK builds and the full device package lifecycle remain unverified.
 

@@ -2,9 +2,7 @@
 
 User-visible changes by source version, not a record of published releases. Release assets, when available, are listed in [GitHub Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases).
 
-## Unreleased
-
-### 0.3.0 - In Development (Not Yet Released)
+## 0.3.0 - 2026-12-06
 
 - Added English source UI strings and a separate `luci-i18n-frpc-multi-zh-cn` Simplified Chinese language package for SDK, IPK, and APK builds.
 - Added per-connection login status tied to the current frpc process, with five-second LuCI refreshes and connecting, reconnecting, error, and unknown states.

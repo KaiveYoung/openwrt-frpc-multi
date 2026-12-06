@@ -6,7 +6,7 @@ OpenWrt 上的 frpc 多连接管理器，提供原生 LuCI 界面。多个服务
 
 使用上游 [frp](https://github.com/fatedier/frp)，不修改协议或二进制。本项目不是 frp 或 OpenWrt 的官方项目。
 
-源码仓库：[KaiveYoung/openwrt-frpc-multi](https://github.com/KaiveYoung/openwrt-frpc-multi)。**0.3.0 仍在开发中，尚未发布**。已发布安装包请查看 [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases)；若暂无 Release，请按下文从源码构建。
+源码仓库：[KaiveYoung/openwrt-frpc-multi](https://github.com/KaiveYoung/openwrt-frpc-multi)。从 [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases/tag/v0.3.0) 下载 **0.3.0** 安装包，或按下文从源码构建。
 
 ## 功能
 
@@ -20,7 +20,7 @@ OpenWrt 上的 frpc 多连接管理器，提供原生 LuCI 界面。多个服务
 
 ## 环境要求
 
-开发版本 **0.3.0** 面向 **frpc 0.66.0**。检查器拒绝其他 frpc 版本，管理员应确保运行时二进制符合要求。项目不捆绑 frpc。
+版本 **0.3.0** 面向 **frpc 0.66.0**。检查器拒绝其他 frpc 版本，管理员应确保运行时二进制符合要求。项目不捆绑 frpc。
 
 需要 OpenWrt 的 procd/rpcd、Lua 5.1、UCI/ubus Lua 绑定、LuCI JSON/nixio 库、`flock` 及 LuCI JavaScript 表单。提供 opkg/IPK 和 apk/APKv3 格式包。`all`/`noarch` 架构标记不保证固件兼容。不保证兼容所有 OpenWrt 衍生版本、新版依赖或每项高级配置；SDK 构建和完整设备包生命周期尚未验证。
 

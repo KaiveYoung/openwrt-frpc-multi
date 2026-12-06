@@ -1,6 +1,6 @@
 # Installation and Building
 
-Version `0.3.0` is in development and not yet released. Check [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases) for published packages; if none are available, build from source below. Package filenames in this guide reflect the current source version, not a published release or a device-compatibility guarantee.
+Download version `0.3.0` from [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases/tag/v0.3.0), or build from source below. Package filenames in this guide reflect version `0.3.0`; publication is not a device-compatibility guarantee.
 
 ## Requirements
 

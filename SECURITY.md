@@ -1,6 +1,6 @@
 # Security Policy
 
-Security fixes currently target the unreleased `0.3.0` development version with `frpc 0.66.0`; there is no released supported version yet. There is no long-term support commitment or response SLA. Other firmware and dependency versions require independent compatibility assessment.
+Security fixes target `0.3.x` with `frpc 0.66.0`. There is no long-term support commitment or response SLA. Other firmware and dependency versions require independent compatibility assessment.
 
 ## Private Reporting
 
