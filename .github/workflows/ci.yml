@@ -1,0 +1,85 @@
+name: Package Builds
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: local-checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ipk-packaging:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install host build dependencies
+        run: sudo apt-get update && sudo apt-get install -y gettext build-essential lua5.1
+      - name: Check out pinned LuCI host tools
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: openwrt/luci
+          ref: aa4865e8e6472d6ba68e541688065fc2235bbd83
+          path: .build/luci
+          sparse-checkout: modules/luci-base/src
+          persist-credentials: false
+      - name: Build po2lmo
+        run: |
+          make -C .build/luci/modules/luci-base/src po2lmo
+          echo "PO2LMO=$PWD/.build/luci/modules/luci-base/src/po2lmo" >> "$GITHUB_ENV"
+      - name: Check translation catalogs
+        run: |
+          msgfmt --check --check-format -o /dev/null package/luci-app-frpc-multi/po/zh_Hans/frpc-multi.po
+          msgcmp package/luci-app-frpc-multi/po/zh_Hans/frpc-multi.po package/luci-app-frpc-multi/po/templates/frpc-multi.pot
+          msgcmp --use-untranslated package/luci-app-frpc-multi/po/templates/frpc-multi.pot package/luci-app-frpc-multi/po/zh_Hans/frpc-multi.po
+      - name: Check production script syntax
+        run: |
+          node --check package/luci-app-frpc-multi/htdocs/luci-static/resources/view/frpc-multi.js
+          for script in package/frpc-multi/files/usr/lib/lua/frpc_multi/*.lua \
+            package/frpc-multi/files/usr/libexec/rpcd/frpc-multi; do
+            luac5.1 -p "$script"
+          done
+          for script in scripts/*.sh scripts/ipk-postinst scripts/ipk-prerm scripts/apk-postinst scripts/apk-prerm \
+            package/frpc-multi/files/etc/init.d/frpc-multi \
+            package/frpc-multi/files/usr/sbin/frpc-multi \
+            package/frpc-multi/files/usr/sbin/frpc-multi-check; do
+            sh -n "$script"
+          done
+      - name: Build IPK packages
+        run: |
+          export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"
+          make ipk
+
+  apk-packaging:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Check out pinned LuCI host tools
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: openwrt/luci
+          ref: aa4865e8e6472d6ba68e541688065fc2235bbd83
+          path: .build/luci
+          sparse-checkout: modules/luci-base/src
+          persist-credentials: false
+      - name: Build native APKv3 packages
+        run: |
+          docker run --rm -v "$PWD:/src:ro" -w /src \
+            -e HOME=/work -e TMPDIR=/work/tmp alpine:3.23 sh -ec '
+              apk add --no-cache make coreutils findutils tar gzip fakeroot build-base gettext
+              mkdir -p /work/tmp
+              cp -R .build/luci/modules/luci-base/src /work/luci-src
+              make -C /work/luci-src po2lmo
+              export PO2LMO=/work/luci-src/po2lmo
+              make apk OUTPUT_DIR=/work/packages WORK_DIR=/work/build
+            '

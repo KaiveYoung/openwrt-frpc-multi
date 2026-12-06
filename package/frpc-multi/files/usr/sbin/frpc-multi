@@ -1,0 +1,6 @@
+#!/bin/sh
+umask 077
+# All mutating entry points, including rpcd and init, share this lock.
+exec 9>/var/lock/frpc-multi.lock || { printf '%s\n' '{"ok":false,"error":"lock_failed"}'; exit 1; }
+/usr/bin/flock -x 9 || { printf '%s\n' '{"ok":false,"error":"lock_failed"}'; exit 1; }
+exec /usr/bin/lua /usr/lib/lua/frpc_multi/cli.lua "$@"

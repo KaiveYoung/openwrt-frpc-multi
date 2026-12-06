@@ -1,0 +1,13 @@
+#!/bin/sh /etc/rc.common
+START=95
+STOP=10
+# Omit USE_PROCD: rc.common would submit an empty service set and remove instances.
+EXTRA_COMMANDS="status"
+EXTRA_HELP="\tstatus          Report connection status\n"
+
+# restart is an idempotent apply; use action restart to force one instance to restart.
+start() { /usr/sbin/frpc-multi apply; }
+reload() { /usr/sbin/frpc-multi apply; }
+restart() { /usr/sbin/frpc-multi apply; }
+stop() { /usr/sbin/frpc-multi stop-all; }
+status() { /usr/sbin/frpc-multi status; }

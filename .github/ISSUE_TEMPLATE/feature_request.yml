@@ -1,0 +1,23 @@
+name: Feature request
+description: Describe the need, use case, and compatibility
+title: "[Feature] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Problem to solve
+      description: Describe the use case and limitations of the current approach, without authentication material.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution and alternatives
+      description: For frpc fields, provide upstream references for a pinned version.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Compatibility, security, and validation prerequisites
+      description: Effects on existing configuration, permissions, dependencies, and target devices, and any synthetic test environment you can provide.

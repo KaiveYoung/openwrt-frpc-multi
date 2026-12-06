@@ -1,0 +1,5 @@
+config global 'main'
+	option enabled '0'
+
+# Add named server, proxy and visitor sections with stable IDs.
+# No example credentials or connections are enabled by default.

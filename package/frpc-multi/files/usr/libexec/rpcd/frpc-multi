@@ -1,0 +1,6 @@
+#!/usr/bin/lua
+local ok = pcall(function() require('frpc_multi.entry').rpc(arg) end)
+if not ok then
+    io.write('{"ok":false,"error":"internal_error"}\n')
+    os.exit(1)
+end

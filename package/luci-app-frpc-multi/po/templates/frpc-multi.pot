@@ -1,0 +1,1210 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: frpc-multi\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 00:00+0000\n"
+"PO-Revision-Date: 2026-12-06 00:00+0000\n"
+"Last-Translator: frpc-multi contributors\n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:635
+msgid "%s (PID %s)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:348
+msgid "%s Each item is key=value, separated at the first equals sign; keys must be unique."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:140
+msgid "%s names must be unique within the same connection."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:88
+msgid "%s; configuration item #%s / %s: %s"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:63
+msgid "A load balancing group name is required when a group key is specified"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:661
+msgid "A page operation is still in progress; please try again later."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:191
+msgid "Add"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:190
+#: htdocs/luci-static/resources/view/frpc-multi.js:210
+msgid "Add %s"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:386
+msgid "Additional authentication scopes"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:377
+msgid "Advanced"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:568
+msgid "Allowed users"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:30
+msgid "Apply error"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:382
+msgid "Authentication method"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:448
+msgid "Bandwidth limit"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:455
+msgid "Bandwidth limit enforcement side"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:58
+msgid "Bandwidth limit must be a non-negative number followed by KB or MB, such as 1MB; 0 means unlimited"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:376
+msgid "Basic"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:69
+msgid "Boolean options must be enabled or disabled"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:211
+msgid "Cancel"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:129
+msgid "Certificate files must be under /etc/frpc-multi/certs/ and must not contain path traversal."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:48
+msgid "Certificate options cannot be retained when TLS is disabled"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:689
+msgid "Check the form, permissions and service status."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:137
+msgid "Child items must reference an existing connection; save the connection before adding child items."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:539
+msgid "Client plugin"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:66
+msgid "Client plugins cannot use local backend health checks"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:150
+msgid "Client plugins only support TCP or STCP proxies."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:715
+msgid "Commit result was not confirmed; reload the page to check draft and runtime status. This page did not call service apply."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:651
+msgid "Committed global switch: disabled"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:651
+msgid "Committed global switch: enabled"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:447
+msgid "Compress proxy data"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:586
+msgid "Compress visitor data"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:38
+msgid "Configuration changed; please apply again"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:703
+msgid "Configuration committed and applied; connection success still requires trusted status evidence or actual forwarding verification."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:717
+msgid "Configuration committed, but runtime application was not confirmed; the old configuration may still be in use or a rollback may have occurred. %s"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:123
+msgid "Configuration item %s: %s must be between 1 and 65535."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:120
+msgid "Configuration item %s: please fill in %s (disabled items must also be complete)."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:113
+msgid "Configuration must use named section IDs starting with a letter and containing at most 64 characters."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:30
+msgid "Configuration not applied"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:32
+msgid "Configuration validation failed"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:20
+msgid "Connecting"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Connection"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:36
+#: htdocs/luci-static/resources/view/frpc-multi.js:40
+msgid "Connection does not exist"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:20
+msgid "Connection failed"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:422
+msgid "Connection metadata"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:35
+msgid "Connection or global switch disabled"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:25
+msgid "Connection or login failed"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:19
+#: htdocs/luci-static/resources/view/frpc-multi.js:640
+msgid "Connection state unknown"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:515
+msgid "Connection transport"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:27
+msgid "Control connection closed"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:27
+msgid "Control connection initialization failed"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:155
+msgid "Credentials must not be retained when plugin authentication is disabled."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:420
+msgid "Custom DNS server"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:561
+msgid "Custom domains"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:334
+msgid "Default (not written to configuration)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:335
+msgid "Disable"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:408
+msgid "Disable TLS custom first byte"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:422
+msgid "Disable log colors"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:19
+msgid "Disabled"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:511
+msgid "Display name"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:57
+msgid "Duplicate items or keys in list"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:46
+msgid "Duplicate name within the same connection"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:271
+#: htdocs/luci-static/resources/view/frpc-multi.js:335
+msgid "Enable"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:520
+msgid "Enable TLS"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:507
+msgid "Enable multi-connection service"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:543
+msgid "Enable plugin authentication"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:403
+msgid "Enabling this prevents verification of the OIDC endpoint identity; the Client Secret and tokens may be stolen. Use the default or disable this in production and configure the correct CA."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:446
+msgid "Encrypt proxy data"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:585
+msgid "Encrypt visitor data"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:453
+msgid "Enter a non-negative number followed by KB or MB, between 1 and 2147483647 bytes; 0 means unlimited."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:513
+msgid "Enter an IP address or domain without a protocol prefix or path."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:437
+msgid "Enter an integer from -1 to 2147483647; -1 disables the corresponding mechanism."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:56
+msgid "Enter an integer within the allowed range"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:46
+msgid "Enter at least one domain or subdomain"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:554
+msgid "Enter the plugin password."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:547
+msgid "Enter the plugin username."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:358
+msgid "Enter valid key=value items with unique keys."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Error"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:505
+msgid "Exactly one named global section is required; check the frpc-multi configuration."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:500
+#: root/usr/share/luci/menu.d/luci-app-frpc-multi.json:3
+msgid "FRP Multi-Connection"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:302
+msgid "FRP name"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:695
+msgid "Failed to commit frpc-multi; service apply was not called."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:39
+msgid "Failed to execute service entry point"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:40
+msgid "Failed to read committed configuration"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:42
+msgid "Failed to write candidate configuration"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:38
+msgid "Failed to write configuration"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:43
+msgid "Failed to write runtime configuration"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:42
+msgid "Failed to write status record"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:70
+msgid "Field contains disallowed control characters"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:71
+msgid "Field is not valid UTF-8 text"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:474
+msgid "For example, /health; not a full URL. The target uses the local service address and port."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:448
+msgid "For example, 500KB or 1MB; 0KB / 0MB means unlimited."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:377
+msgid "For frpc 0.66.0. Leave empty to use existing defaults; changing type or authentication method clears inapplicable fields. Secrets and credentials in headers are stored in plain text; configure with care."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:506
+msgid "Global settings"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:65
+msgid "HTTP Basic authentication or routing username must not contain a colon"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:487
+msgid "HTTP Basic authentication or routing username must not contain a colon."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:481
+msgid "HTTP Basic password"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:480
+msgid "HTTP Basic username"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:540
+msgid "HTTP forward proxy"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:68
+msgid "HTTP health checks require a path starting with /"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:55
+msgid "HTTP proxy username must not contain a colon"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:162
+#: htdocs/luci-static/resources/view/frpc-multi.js:550
+msgid "HTTP proxy username must not contain a colon."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:480
+msgid "HTTP route paths"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:64
+msgid "HTTP username and password must be provided together"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:563
+msgid "HTTP/HTTPS requires at least one custom domain or subdomain."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:168
+msgid "HTTP/HTTPS requires at least one domain or subdomain."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:478
+msgid "Health check HTTP headers"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:474
+msgid "Health check HTTP path"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:468
+msgid "Health check interval (seconds)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:467
+msgid "Health check maximum failures"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:477
+msgid "Health check path must start with / and must not contain newlines."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:466
+msgid "Health check timeout (seconds)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:462
+msgid "Health check type"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:418
+msgid "Heartbeat interval (seconds)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:419
+msgid "Heartbeat timeout (seconds)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:62
+msgid "Heartbeat timeout must not be less than the heartbeat interval"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:25
+msgid "Incomplete status event; waiting for confirmation"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:39
+msgid "Internal service error"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:47
+msgid "Invalid CA path"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:59
+msgid "Invalid URL format or scheme"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:39
+msgid "Invalid action parameters"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:668
+msgid "Invalid action."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:51
+msgid "Invalid address"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:33
+msgid "Invalid configuration"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:50
+msgid "Invalid domain"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:57
+msgid "Invalid key in key=value list"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:56
+msgid "Invalid option value"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:153
+msgid "Invalid plugin authentication switch."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:34
+msgid "Invalid stable ID"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:23
+msgid "Invalid status record"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:367
+msgid "Key-value list contains invalid items or duplicate keys."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:70
+msgid "List must not be empty"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:51
+msgid "Listen address must be an IP address"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:459
+msgid "Load balancing group"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:459
+msgid "Load balancing group key"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:414
+msgid "Local IP to bind when connecting to the server"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:582
+msgid "Local listen address"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:584
+msgid "Local listen port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:557
+msgid "Local service address"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:151
+msgid "Local service address and port must not be retained in plugin mode."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:559
+msgid "Local service port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:424
+msgid "Log level"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:20
+msgid "Logged in"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:285
+msgid "Masking only hides the on-screen value; secrets in UCI and runtime configuration are not encrypted at rest."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:501
+msgid "Multiple connections run simultaneously, each with independent proxies and visitors. All configuration (including disabled items) must be complete and pass final backend validation. Save a connection before creating its child items. New IDs must start with a letter, contain only letters, digits and underscores, and be at most 64 characters long; changing the display name does not change the ID."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:417
+msgid "Multiplexer keepalive interval (seconds)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:421
+msgid "NAT traversal STUN server"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Name"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:201
+#: htdocs/luci-static/resources/view/frpc-multi.js:241
+msgid "Name (stable ID)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:206
+msgid "Name is invalid or already exists."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:225
+msgid "Name is invalid, already exists, or write permission is denied."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:304
+msgid "Name must not be empty."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:652
+msgid "No committed server connections yet."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:540
+msgid "No plugin (forward local service)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:644
+msgid "None"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Not running"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:404
+msgid "OAuth2 Client Credentials endpoint; HTTPS is recommended. HTTP transmits the Client Secret and tokens in plain text and must not be used over untrusted networks."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:393
+msgid "OIDC Audience"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:392
+msgid "OIDC Client ID"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:392
+msgid "OIDC Client Secret"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:393
+msgid "OIDC Scope"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:394
+msgid "OIDC Token Endpoint URL"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:395
+msgid "OIDC additional endpoint parameters"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:396
+msgid "OIDC trusted CA file"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:389
+msgid "Only HeartBeats and NewWorkConns are supported."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:345
+#: htdocs/luci-static/resources/view/frpc-multi.js:528
+msgid "Only files under /etc/frpc-multi/certs/ are allowed; path traversal is not permitted."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:411
+msgid "Only http://, socks5:// and ntlm:// are supported. Specify an explicit port with no path or query; the URL may contain credentials."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:574
+msgid "Only listens on 127.0.0.1 by default. A LAN or wildcard address broadens access; check access control and firewall settings yourself. This interface does not automatically open ports."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:80
+msgid "Operation failed (unknown error code)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:291
+msgid "Parent connection (stable ID)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:35
+msgid "Parent connection does not exist"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:59
+msgid "Path must start with /"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:148
+msgid "Plugin authentication fields must not be retained when no plugin is used."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:552
+msgid "Plugin password"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:545
+msgid "Plugin username"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:53
+msgid "Plugins only support TCP or STCP proxies"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:542
+msgid "Plugins run inside frpc; no separate local SOCKS/HTTP proxy is needed. Only TCP and STCP are supported; plugins and local service forwarding are mutually exclusive."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:45
+msgid "Port must be between 1 and 65535"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:415
+msgid "Pre-established connection pool size"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:43
+msgid "Previous apply did not complete"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Process"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:36
+#: htdocs/luci-static/resources/view/frpc-multi.js:44
+msgid "Process failed to start"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:37
+msgid "Process failed to stop"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Proxy"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:534
+msgid "Proxy (provide services)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:490
+msgid "Proxy annotations"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:489
+msgid "Proxy metadata"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:537
+msgid "Proxy type"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:20
+msgid "Reconnecting"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:600
+msgid "Refresh status"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:599
+msgid "Refreshes every 5 seconds. Logged-in status is based on current client login/disconnection events and does not prove successful proxy or visitor forwarding; unknown is shown when collection is unavailable or evidence has expired. Temporary start/stop actions only affect committed configuration."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:560
+msgid "Remote port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:579
+msgid "Remote proxy name"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:580
+msgid "Remote user"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:45
+msgid "Required text is empty or incorrectly formatted"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:481
+msgid "Rewrite Host"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:37
+msgid "Rollback failed"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:30
+msgid "Rolled back"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:484
+msgid "Route by HTTP Basic user"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Running"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:41
+msgid "Runtime directory or dependencies unavailable"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:598
+msgid "Runtime overview"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:555
+msgid "SOCKS5 password must be at most 255 UTF-8 bytes."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:540
+msgid "SOCKS5 proxy"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:54
+msgid "SOCKS5 username and password must each be at most 255 UTF-8 bytes"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:160
+msgid "SOCKS5 username and password must each be at most 255 UTF-8 bytes."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:549
+msgid "SOCKS5 username must be at most 255 UTF-8 bytes."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:213
+msgid "Save"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:602
+msgid "Save and edit dialogs only save uncommitted drafts without applying them. Use Save & Apply on this page: save the form, commit only frpc-multi, then apply the service. Do not use the global pending changes bar instead of this page."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:718
+msgid "Saving or committing was not confirmed; service apply was not called. %s"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:567
+#: htdocs/luci-static/resources/view/frpc-multi.js:581
+msgid "Secret key"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:67
+msgid "Select a health check type first"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:144
+msgid "Select a supported client plugin."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:165
+msgid "Select a supported proxy type."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:170
+msgid "Select a supported visitor type."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:300
+msgid "Select an existing connection."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:456
+msgid "Send PROXY Protocol to the backend"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:512
+msgid "Server address"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:413
+msgid "Server connection TCP keepalive (seconds)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:412
+msgid "Server connection timeout (seconds)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:508
+msgid "Server connections"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:28
+msgid "Server heartbeat timed out"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:514
+msgid "Server port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:26
+msgid "Server rejected authentication"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:28
+msgid "Server rejected heartbeat"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:26
+msgid "Server rejected login"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:32
+msgid "Service busy; please try again later"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:482
+msgid "Set request headers"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:483
+msgid "Set response headers"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:397
+msgid "Skip OIDC certificate verification (dangerous)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:44
+msgid "Some connections failed to apply; check the overview"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:49
+msgid "Some fields do not apply to the current type"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Stable ID"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:204
+msgid "Start with a letter, use only letters, digits and underscores, and at most 64 characters; fixed after saving and used by child references."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:22
+msgid "Status collection is not enabled yet; restart this connection to enable it"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:22
+msgid "Status collector unavailable"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:24
+msgid "Status evidence has expired"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:24
+msgid "Status record does not match the current process"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:623
+msgid "Status unavailable; process and connection states cannot be determined."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:622
+msgid "Status unavailable; process and connection states cannot be determined. %s"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:19
+msgid "Stopped"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:433
+msgid "Structured status collection forces debug logging with colors disabled, overriding normal configuration values; this option is read-only. Raw logs and arbitrary log paths are not available."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:564
+msgid "Subdomain"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:566
+msgid "Subdomain must be a single domain label."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Synchronization"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:641
+msgid "Synchronization state unknown"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:30
+msgid "Synchronized"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:416
+msgid "TCP multiplexing"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:521
+msgid "TLS cannot be disabled for WSS. Enabling TLS does not imply certificate verification; server identity verification is not guaranteed without a trusted CA."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:407
+msgid "TLS client certificate"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:61
+msgid "TLS client certificate and private key must be provided together"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:131
+msgid "TLS client certificate and private key must be provided together."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:407
+msgid "TLS client private key"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:529
+msgid "TLS verification name"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:674
+msgid "Temporary action failed; check configuration, permissions and service status."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:647
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Temporary actions"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:632
+msgid "Temporary restart"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:632
+msgid "Temporary start"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:632
+msgid "Temporary stop"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:456
+msgid "The backend must support the selected protocol or connections may fail."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:473
+msgid "The failure count in frpc 0.66.0 is cumulative and must not be treated as strictly consecutive failures. Failed checks unregister the proxy; it is registered again after recovery."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:534
+msgid "The parent connection is referenced by stable ID. Changing type removes fields that no longer apply when saving."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:428
+msgid "The running service uses Debug with colors disabled for connection status collection; saved values are retained only for normal configuration generation. Raw logs are not written to disk or returned."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:246
+msgid "The stable ID of an existing item cannot be changed to avoid breaking child references."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:253
+msgid "This connection still has proxies or visitors; remove all its child items (including disabled items) first."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:69
+msgid "This field must use a UCI list"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:519
+msgid "Token (optional)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:134
+msgid "Token must not be retained in OIDC mode."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:60
+msgid "Total annotation size exceeds the allowed limit"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:425
+msgid "Trace/Debug may log payloads or network information. Logs remain under service control; arbitrary log paths and raw log browsing are not available."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:525
+msgid "Trusted CA file"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:420
+msgid "UDP packet size"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:615
+msgid "Unable to read draft status; do not assume configuration has been committed or applied."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:41
+msgid "Unable to read process manager status"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:608
+msgid "Uncommitted configuration exists and has not been applied. Use Save & Apply on this page."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:608
+msgid "Uncommitted drafts and runtime synchronization are shown separately; the backend determines the synchronization state in the overview."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Unknown"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:644
+msgid "Unknown status reason"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:34
+msgid "Unsupported action"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:53
+msgid "Unsupported client plugin"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:52
+msgid "Unsupported configuration field"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:411
+msgid "Upstream proxy URL for connecting to frps"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:518
+msgid "User"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:544
+msgid "Username and password are required by default. SOCKS5/HTTP Basic client authentication is not encrypted; use STCP or a trusted network. Disabling authentication creates an anonymous proxy, which should not be exposed to the Internet; this page does not configure firewall access control."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:158
+msgid "Username and password are required when plugin authentication is enabled (disabled items must also be complete)."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Visitor"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:573
+msgid "Visitor (access services)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:50
+msgid "Visitor listener conflict"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:577
+msgid "Visitor type"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:47
+msgid "WSS requires TLS"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:127
+#: htdocs/luci-static/resources/view/frpc-multi.js:523
+msgid "WSS requires TLS."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:23
+msgid "Waiting for client status evidence"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:583
+msgid "Warning: a non-loopback address may allow other devices to access remote services; secret key verification does not provide access control for the local listener."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:195
+#: htdocs/luci-static/resources/view/frpc-multi.js:662
+msgid "Write permission denied."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:33
+msgid "frpc configuration validation failed"
+msgstr ""

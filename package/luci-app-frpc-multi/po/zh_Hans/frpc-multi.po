@@ -1,0 +1,1210 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: frpc-multi\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 00:00+0000\n"
+"PO-Revision-Date: 2026-12-06 00:00+0000\n"
+"Last-Translator: frpc-multi contributors\n"
+"Language-Team: Simplified Chinese\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:635
+msgid "%s (PID %s)"
+msgstr "%s (PID %s)"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:348
+msgid "%s Each item is key=value, separated at the first equals sign; keys must be unique."
+msgstr "%s 每项为 key=value，按第一个等号分隔；键不能重复。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:140
+msgid "%s names must be unique within the same connection."
+msgstr "同一连接内的 %s 名称不能重复。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:88
+msgid "%s; configuration item #%s / %s: %s"
+msgstr "%s；配置项 #%s / %s：%s"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:63
+msgid "A load balancing group name is required when a group key is specified"
+msgstr "填写负载均衡组密钥时必须指定组名"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:661
+msgid "A page operation is still in progress; please try again later."
+msgstr "页面操作尚未完成，请稍后重试。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:191
+msgid "Add"
+msgstr "添加"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:190
+#: htdocs/luci-static/resources/view/frpc-multi.js:210
+msgid "Add %s"
+msgstr "添加%s"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:386
+msgid "Additional authentication scopes"
+msgstr "额外认证范围"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:377
+msgid "Advanced"
+msgstr "高级"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:568
+msgid "Allowed users"
+msgstr "允许的用户"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:30
+msgid "Apply error"
+msgstr "应用错误"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:382
+msgid "Authentication method"
+msgstr "认证方式"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:448
+msgid "Bandwidth limit"
+msgstr "带宽限制"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:455
+msgid "Bandwidth limit enforcement side"
+msgstr "限速执行端"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:58
+msgid "Bandwidth limit must be a non-negative number followed by KB or MB, such as 1MB; 0 means unlimited"
+msgstr "限速应为非负数加 KB 或 MB，例如 1MB；0 表示不限速"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:376
+msgid "Basic"
+msgstr "基本"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:69
+msgid "Boolean options must be enabled or disabled"
+msgstr "布尔选项必须为启用或禁用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:211
+msgid "Cancel"
+msgstr "取消"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:129
+msgid "Certificate files must be under /etc/frpc-multi/certs/ and must not contain path traversal."
+msgstr "证书文件必须位于 /etc/frpc-multi/certs/ 内，且不能包含路径穿越。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:48
+msgid "Certificate options cannot be retained when TLS is disabled"
+msgstr "TLS 关闭时不能保留证书选项"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:689
+msgid "Check the form, permissions and service status."
+msgstr "请检查表单、权限及服务状态。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:137
+msgid "Child items must reference an existing connection; save the connection before adding child items."
+msgstr "子项必须选择一个现有连接，请先保存连接再添加子项。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:539
+msgid "Client plugin"
+msgstr "客户端插件"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:66
+msgid "Client plugins cannot use local backend health checks"
+msgstr "客户端插件不能使用本地后端健康检查"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:150
+msgid "Client plugins only support TCP or STCP proxies."
+msgstr "客户端插件仅支持 TCP 或 STCP 代理。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:715
+msgid "Commit result was not confirmed; reload the page to check draft and runtime status. This page did not call service apply."
+msgstr "未确认提交结果，请重新载入页面确认草稿及运行状态；本页未调用服务应用。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:651
+msgid "Committed global switch: disabled"
+msgstr "已提交全局开关：禁用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:651
+msgid "Committed global switch: enabled"
+msgstr "已提交全局开关：启用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:447
+msgid "Compress proxy data"
+msgstr "压缩代理数据"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:586
+msgid "Compress visitor data"
+msgstr "压缩 Visitor 数据"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:38
+msgid "Configuration changed; please apply again"
+msgstr "配置已变化，请重新应用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:703
+msgid "Configuration committed and applied; connection success still requires trusted status evidence or actual forwarding verification."
+msgstr "配置已提交并应用；连接成功与否仍需可信状态或实际转发验证。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:717
+msgid "Configuration committed, but runtime application was not confirmed; the old configuration may still be in use or a rollback may have occurred. %s"
+msgstr "配置已提交，但未确认运行应用成功；可能仍使用旧配置或已回退。 %s"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:123
+msgid "Configuration item %s: %s must be between 1 and 65535."
+msgstr "配置项 %s：%s 必须为 1 至 65535。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:120
+msgid "Configuration item %s: please fill in %s (disabled items must also be complete)."
+msgstr "配置项 %s：请填写 %s（禁用项也必须完整）。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:113
+msgid "Configuration must use named section IDs starting with a letter and containing at most 64 characters."
+msgstr "配置必须使用字母开头、最多 64 位的命名 section ID。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:30
+msgid "Configuration not applied"
+msgstr "配置未生效"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:32
+msgid "Configuration validation failed"
+msgstr "配置校验失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:20
+msgid "Connecting"
+msgstr "正在连接"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Connection"
+msgstr "连接"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:36
+#: htdocs/luci-static/resources/view/frpc-multi.js:40
+msgid "Connection does not exist"
+msgstr "连接不存在"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:20
+msgid "Connection failed"
+msgstr "连接失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:422
+msgid "Connection metadata"
+msgstr "连接元数据"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:35
+msgid "Connection or global switch disabled"
+msgstr "连接或全局开关已禁用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:25
+msgid "Connection or login failed"
+msgstr "连接或登录失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:19
+#: htdocs/luci-static/resources/view/frpc-multi.js:640
+msgid "Connection state unknown"
+msgstr "连接状态未知"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:515
+msgid "Connection transport"
+msgstr "连接传输"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:27
+msgid "Control connection closed"
+msgstr "控制连接已断开"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:27
+msgid "Control connection initialization failed"
+msgstr "控制连接初始化失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:155
+msgid "Credentials must not be retained when plugin authentication is disabled."
+msgstr "关闭插件认证时不能保留凭据。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:420
+msgid "Custom DNS server"
+msgstr "自定义 DNS 服务器"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:561
+msgid "Custom domains"
+msgstr "自定义域名"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:334
+msgid "Default (not written to configuration)"
+msgstr "默认（不写入配置）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:335
+msgid "Disable"
+msgstr "禁用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:408
+msgid "Disable TLS custom first byte"
+msgstr "禁用 TLS 自定义首字节"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:422
+msgid "Disable log colors"
+msgstr "禁用日志颜色"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:19
+msgid "Disabled"
+msgstr "已禁用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:511
+msgid "Display name"
+msgstr "显示名称"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:57
+msgid "Duplicate items or keys in list"
+msgstr "列表中存在重复项或重复键"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:46
+msgid "Duplicate name within the same connection"
+msgstr "同一连接内名称重复"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:271
+#: htdocs/luci-static/resources/view/frpc-multi.js:335
+msgid "Enable"
+msgstr "启用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:520
+msgid "Enable TLS"
+msgstr "启用 TLS"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:507
+msgid "Enable multi-connection service"
+msgstr "启用多连接服务"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:543
+msgid "Enable plugin authentication"
+msgstr "启用插件认证"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:403
+msgid "Enabling this prevents verification of the OIDC endpoint identity; the Client Secret and tokens may be stolen. Use the default or disable this in production and configure the correct CA."
+msgstr "启用后无法认证 OIDC 端点身份，Client Secret 和令牌可能被窃取；生产环境应保持默认或禁用，并配置正确的 CA。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:446
+msgid "Encrypt proxy data"
+msgstr "加密代理数据"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:585
+msgid "Encrypt visitor data"
+msgstr "加密 Visitor 数据"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:453
+msgid "Enter a non-negative number followed by KB or MB, between 1 and 2147483647 bytes; 0 means unlimited."
+msgstr "请输入非负数加 KB 或 MB，范围为 1 至 2147483647 字节；0 表示不限速。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:513
+msgid "Enter an IP address or domain without a protocol prefix or path."
+msgstr "填写 IP 或域名，不含协议前缀或路径。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:437
+msgid "Enter an integer from -1 to 2147483647; -1 disables the corresponding mechanism."
+msgstr "请输入 -1 至 2147483647 的整数；-1 表示禁用相应机制。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:56
+msgid "Enter an integer within the allowed range"
+msgstr "请输入允许范围内的整数"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:46
+msgid "Enter at least one domain or subdomain"
+msgstr "至少填写一个域名或子域名"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:554
+msgid "Enter the plugin password."
+msgstr "请填写插件密码。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:547
+msgid "Enter the plugin username."
+msgstr "请填写插件用户名。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:358
+msgid "Enter valid key=value items with unique keys."
+msgstr "请填写合法且不重复的 key=value。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Error"
+msgstr "错误"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:505
+msgid "Exactly one named global section is required; check the frpc-multi configuration."
+msgstr "需要唯一的命名 global 配置段，请检查 frpc-multi 配置。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:500
+#: root/usr/share/luci/menu.d/luci-app-frpc-multi.json:3
+msgid "FRP Multi-Connection"
+msgstr "FRP 多连接"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:302
+msgid "FRP name"
+msgstr "FRP 名称"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:695
+msgid "Failed to commit frpc-multi; service apply was not called."
+msgstr "仅提交 frpc-multi 失败，未调用服务应用。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:39
+msgid "Failed to execute service entry point"
+msgstr "服务入口执行失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:40
+msgid "Failed to read committed configuration"
+msgstr "读取已提交配置失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:42
+msgid "Failed to write candidate configuration"
+msgstr "候选配置写入失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:38
+msgid "Failed to write configuration"
+msgstr "配置写入失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:43
+msgid "Failed to write runtime configuration"
+msgstr "运行配置写入失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:42
+msgid "Failed to write status record"
+msgstr "状态记录写入失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:70
+msgid "Field contains disallowed control characters"
+msgstr "字段包含不允许的控制字符"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:71
+msgid "Field is not valid UTF-8 text"
+msgstr "字段不是合法的 UTF-8 文本"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:474
+msgid "For example, /health; not a full URL. The target uses the local service address and port."
+msgstr "例如 /health；不是完整 URL，目标使用本地服务地址与端口。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:448
+msgid "For example, 500KB or 1MB; 0KB / 0MB means unlimited."
+msgstr "例如 500KB 或 1MB；0KB / 0MB 表示不限速。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:377
+msgid "For frpc 0.66.0. Leave empty to use existing defaults; changing type or authentication method clears inapplicable fields. Secrets and credentials in headers are stored in plain text; configure with care."
+msgstr "针对 frpc 0.66.0。留空使用现有默认行为；切换类型或认证方式会清除不适用字段。密钥和头部中的凭据以明文存储，请谨慎设置。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:506
+msgid "Global settings"
+msgstr "全局设置"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:65
+msgid "HTTP Basic authentication or routing username must not contain a colon"
+msgstr "HTTP Basic 认证或路由用户名不能包含冒号"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:487
+msgid "HTTP Basic authentication or routing username must not contain a colon."
+msgstr "HTTP Basic 认证或路由用户名不能包含冒号。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:481
+msgid "HTTP Basic password"
+msgstr "HTTP Basic 密码"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:480
+msgid "HTTP Basic username"
+msgstr "HTTP Basic 用户名"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:540
+msgid "HTTP forward proxy"
+msgstr "HTTP 正向代理"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:68
+msgid "HTTP health checks require a path starting with /"
+msgstr "HTTP 健康检查必须填写以 / 开头的路径"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:55
+msgid "HTTP proxy username must not contain a colon"
+msgstr "HTTP 代理用户名不能包含冒号"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:162
+#: htdocs/luci-static/resources/view/frpc-multi.js:550
+msgid "HTTP proxy username must not contain a colon."
+msgstr "HTTP 代理用户名不能包含冒号。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:480
+msgid "HTTP route paths"
+msgstr "HTTP 路由路径"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:64
+msgid "HTTP username and password must be provided together"
+msgstr "HTTP 用户名和密码必须成对填写"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:563
+msgid "HTTP/HTTPS requires at least one custom domain or subdomain."
+msgstr "HTTP/HTTPS 至少填写一个自定义域名或子域名。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:168
+msgid "HTTP/HTTPS requires at least one domain or subdomain."
+msgstr "HTTP/HTTPS 至少填写一个域名或子域名。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:478
+msgid "Health check HTTP headers"
+msgstr "健康检查 HTTP 头"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:474
+msgid "Health check HTTP path"
+msgstr "健康检查 HTTP 路径"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:468
+msgid "Health check interval (seconds)"
+msgstr "健康检查间隔（秒）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:467
+msgid "Health check maximum failures"
+msgstr "健康检查最大失败次数"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:477
+msgid "Health check path must start with / and must not contain newlines."
+msgstr "健康检查路径必须以 / 开头，不能包含换行。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:466
+msgid "Health check timeout (seconds)"
+msgstr "健康检查超时（秒）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:462
+msgid "Health check type"
+msgstr "健康检查类型"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:418
+msgid "Heartbeat interval (seconds)"
+msgstr "心跳间隔（秒）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:419
+msgid "Heartbeat timeout (seconds)"
+msgstr "心跳超时（秒）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:62
+msgid "Heartbeat timeout must not be less than the heartbeat interval"
+msgstr "心跳超时不能小于心跳间隔"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:25
+msgid "Incomplete status event; waiting for confirmation"
+msgstr "状态事件不完整，等待重新确认"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:39
+msgid "Internal service error"
+msgstr "服务内部错误"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:47
+msgid "Invalid CA path"
+msgstr "CA 路径不合法"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:59
+msgid "Invalid URL format or scheme"
+msgstr "URL 格式或协议不合法"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:39
+msgid "Invalid action parameters"
+msgstr "操作参数不合法"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:668
+msgid "Invalid action."
+msgstr "无效操作。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:51
+msgid "Invalid address"
+msgstr "地址不合法"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:33
+msgid "Invalid configuration"
+msgstr "配置无效"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:50
+msgid "Invalid domain"
+msgstr "域名不合法"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:57
+msgid "Invalid key in key=value list"
+msgstr "key=value 列表的键名不合法"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:56
+msgid "Invalid option value"
+msgstr "选项值不合法"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:153
+msgid "Invalid plugin authentication switch."
+msgstr "插件认证开关不合法。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:34
+msgid "Invalid stable ID"
+msgstr "无效的稳定 ID"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:23
+msgid "Invalid status record"
+msgstr "状态记录无效"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:367
+msgid "Key-value list contains invalid items or duplicate keys."
+msgstr "键值列表包含非法项或重复键。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:70
+msgid "List must not be empty"
+msgstr "列表不能为空"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:51
+msgid "Listen address must be an IP address"
+msgstr "监听地址必须为 IP 地址"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:459
+msgid "Load balancing group"
+msgstr "负载均衡组"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:459
+msgid "Load balancing group key"
+msgstr "负载均衡组密钥"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:414
+msgid "Local IP to bind when connecting to the server"
+msgstr "连接服务器时绑定的本地 IP"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:582
+msgid "Local listen address"
+msgstr "本地监听地址"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:584
+msgid "Local listen port"
+msgstr "本地监听端口"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:557
+msgid "Local service address"
+msgstr "本地服务地址"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:151
+msgid "Local service address and port must not be retained in plugin mode."
+msgstr "插件模式不能保留本地服务地址或端口。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:559
+msgid "Local service port"
+msgstr "本地服务端口"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:424
+msgid "Log level"
+msgstr "日志级别"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:20
+msgid "Logged in"
+msgstr "已登录"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:285
+msgid "Masking only hides the on-screen value; secrets in UCI and runtime configuration are not encrypted at rest."
+msgstr "掩码只隐藏屏幕显示，UCI 与运行配置中的密钥并非加密存储。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:501
+msgid "Multiple connections run simultaneously, each with independent proxies and visitors. All configuration (including disabled items) must be complete and pass final backend validation. Save a connection before creating its child items. New IDs must start with a letter, contain only letters, digits and underscores, and be at most 64 characters long; changing the display name does not change the ID."
+msgstr "多个连接同时运行，各自拥有独立 Proxy 和 Visitor。所有配置（包括禁用项）都必须完整并通过后端最终校验。请先保存连接，再创建其子项。新增 ID 必须以字母开头，仅含字母、数字、下划线，最多 64 位；修改显示名称不会改变 ID。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:417
+msgid "Multiplexer keepalive interval (seconds)"
+msgstr "多路复用 Keepalive 间隔（秒）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:421
+msgid "NAT traversal STUN server"
+msgstr "NAT 穿透 STUN 服务器"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Name"
+msgstr "名称"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:201
+#: htdocs/luci-static/resources/view/frpc-multi.js:241
+msgid "Name (stable ID)"
+msgstr "名称（稳定 ID）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:206
+msgid "Name is invalid or already exists."
+msgstr "名称不合法或已存在。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:225
+msgid "Name is invalid, already exists, or write permission is denied."
+msgstr "名称不合法、已存在或没有写入权限。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:304
+msgid "Name must not be empty."
+msgstr "名称不能为空。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:652
+msgid "No committed server connections yet."
+msgstr "暂无已提交的服务器连接。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:540
+msgid "No plugin (forward local service)"
+msgstr "不使用插件（转发本地服务）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:644
+msgid "None"
+msgstr "无"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Not running"
+msgstr "未运行"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:404
+msgid "OAuth2 Client Credentials endpoint; HTTPS is recommended. HTTP transmits the Client Secret and tokens in plain text and must not be used over untrusted networks."
+msgstr "OAuth2 Client Credentials 端点，推荐 HTTPS。HTTP 会以明文传输 Client Secret 与令牌，不应经过不可信网络。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:393
+msgid "OIDC Audience"
+msgstr "OIDC Audience"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:392
+msgid "OIDC Client ID"
+msgstr "OIDC Client ID"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:392
+msgid "OIDC Client Secret"
+msgstr "OIDC Client Secret"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:393
+msgid "OIDC Scope"
+msgstr "OIDC Scope"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:394
+msgid "OIDC Token Endpoint URL"
+msgstr "OIDC Token Endpoint URL"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:395
+msgid "OIDC additional endpoint parameters"
+msgstr "OIDC 额外端点参数"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:396
+msgid "OIDC trusted CA file"
+msgstr "OIDC 受信 CA 文件"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:389
+msgid "Only HeartBeats and NewWorkConns are supported."
+msgstr "仅支持 HeartBeats、NewWorkConns。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:345
+#: htdocs/luci-static/resources/view/frpc-multi.js:528
+msgid "Only files under /etc/frpc-multi/certs/ are allowed; path traversal is not permitted."
+msgstr "仅允许 /etc/frpc-multi/certs/ 下的文件，不能包含路径穿越。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:411
+msgid "Only http://, socks5:// and ntlm:// are supported. Specify an explicit port with no path or query; the URL may contain credentials."
+msgstr "仅支持 http://、socks5://、ntlm://，必须显式指定端口，不含路径或查询；URL 可能包含凭据。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:574
+msgid "Only listens on 127.0.0.1 by default. A LAN or wildcard address broadens access; check access control and firewall settings yourself. This interface does not automatically open ports."
+msgstr "默认只监听 127.0.0.1。改为 LAN 或通配地址会扩大访问范围，请自行检查访问控制和防火墙；本界面不会自动开放端口。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:80
+msgid "Operation failed (unknown error code)"
+msgstr "操作失败（未知错误码）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:291
+msgid "Parent connection (stable ID)"
+msgstr "所属连接（稳定 ID）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:35
+msgid "Parent connection does not exist"
+msgstr "所属连接不存在"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:59
+msgid "Path must start with /"
+msgstr "路径必须以 / 开头"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:148
+msgid "Plugin authentication fields must not be retained when no plugin is used."
+msgstr "未使用插件时不能保留插件认证字段。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:552
+msgid "Plugin password"
+msgstr "插件密码"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:545
+msgid "Plugin username"
+msgstr "插件用户名"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:53
+msgid "Plugins only support TCP or STCP proxies"
+msgstr "插件仅支持 TCP 或 STCP 代理"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:542
+msgid "Plugins run inside frpc; no separate local SOCKS/HTTP proxy is needed. Only TCP and STCP are supported; plugins and local service forwarding are mutually exclusive."
+msgstr "插件由 frpc 内置运行，无需另启本地 SOCKS/HTTP 代理；仅支持 TCP、STCP，与本地服务转发互斥。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:45
+msgid "Port must be between 1 and 65535"
+msgstr "端口必须为 1 至 65535"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:415
+msgid "Pre-established connection pool size"
+msgstr "预建立连接池大小"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:43
+msgid "Previous apply did not complete"
+msgstr "上次应用未完成"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Process"
+msgstr "进程"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:36
+#: htdocs/luci-static/resources/view/frpc-multi.js:44
+msgid "Process failed to start"
+msgstr "进程启动失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:37
+msgid "Process failed to stop"
+msgstr "进程停止失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Proxy"
+msgstr "Proxy"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:534
+msgid "Proxy (provide services)"
+msgstr "Proxy（提供服务）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:490
+msgid "Proxy annotations"
+msgstr "Proxy 注解"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:489
+msgid "Proxy metadata"
+msgstr "Proxy 元数据"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:537
+msgid "Proxy type"
+msgstr "代理类型"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:20
+msgid "Reconnecting"
+msgstr "正在重连"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:600
+msgid "Refresh status"
+msgstr "刷新状态"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:599
+msgid "Refreshes every 5 seconds. Logged-in status is based on current client login/disconnection events and does not prove successful proxy or visitor forwarding; unknown is shown when collection is unavailable or evidence has expired. Temporary start/stop actions only affect committed configuration."
+msgstr "每 5 秒刷新。已登录依据当前客户端的登录/断线事件，不代表 Proxy 或 Visitor 已转发成功；采集不可用或证据过期时显示未知。临时启停只影响已提交配置。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:560
+msgid "Remote port"
+msgstr "远端端口"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:579
+msgid "Remote proxy name"
+msgstr "远端 Proxy 名称"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:580
+msgid "Remote user"
+msgstr "远端用户"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:45
+msgid "Required text is empty or incorrectly formatted"
+msgstr "必填文本为空或格式不正确"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:481
+msgid "Rewrite Host"
+msgstr "重写 Host"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:37
+msgid "Rollback failed"
+msgstr "回退失败"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:30
+msgid "Rolled back"
+msgstr "已回退"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:484
+msgid "Route by HTTP Basic user"
+msgstr "按 HTTP Basic 用户路由"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Running"
+msgstr "运行中"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:41
+msgid "Runtime directory or dependencies unavailable"
+msgstr "运行目录或依赖不可用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:598
+msgid "Runtime overview"
+msgstr "运行总览"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:555
+msgid "SOCKS5 password must be at most 255 UTF-8 bytes."
+msgstr "SOCKS5 密码最多 255 个 UTF-8 字节。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:540
+msgid "SOCKS5 proxy"
+msgstr "SOCKS5 代理"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:54
+msgid "SOCKS5 username and password must each be at most 255 UTF-8 bytes"
+msgstr "SOCKS5 用户名和密码各最多 255 个 UTF-8 字节"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:160
+msgid "SOCKS5 username and password must each be at most 255 UTF-8 bytes."
+msgstr "SOCKS5 用户名和密码各最多 255 个 UTF-8 字节。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:549
+msgid "SOCKS5 username must be at most 255 UTF-8 bytes."
+msgstr "SOCKS5 用户名最多 255 个 UTF-8 字节。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:213
+msgid "Save"
+msgstr "保存"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:602
+msgid "Save and edit dialogs only save uncommitted drafts without applying them. Use Save & Apply on this page: save the form, commit only frpc-multi, then apply the service. Do not use the global pending changes bar instead of this page."
+msgstr "“保存”及编辑弹窗只保存未提交草稿，不会应用。请使用本页“保存并应用”：先保存表单，再仅提交 frpc-multi，最后应用服务。不要用全局待提交栏代替本页应用。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:718
+msgid "Saving or committing was not confirmed; service apply was not called. %s"
+msgstr "保存或提交未确认成功，未调用服务应用。 %s"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:567
+#: htdocs/luci-static/resources/view/frpc-multi.js:581
+msgid "Secret key"
+msgstr "访问密钥"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:67
+msgid "Select a health check type first"
+msgstr "请先选择健康检查类型"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:144
+msgid "Select a supported client plugin."
+msgstr "请选择支持的客户端插件。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:165
+msgid "Select a supported proxy type."
+msgstr "请选择支持的 Proxy 类型。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:170
+msgid "Select a supported visitor type."
+msgstr "请选择支持的 Visitor 类型。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:300
+msgid "Select an existing connection."
+msgstr "请选择现有连接。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:456
+msgid "Send PROXY Protocol to the backend"
+msgstr "向后端发送 PROXY Protocol"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:512
+msgid "Server address"
+msgstr "服务器地址"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:413
+msgid "Server connection TCP keepalive (seconds)"
+msgstr "服务器连接 TCP Keepalive（秒）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:412
+msgid "Server connection timeout (seconds)"
+msgstr "连接服务器超时（秒）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:508
+msgid "Server connections"
+msgstr "服务器连接"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:28
+msgid "Server heartbeat timed out"
+msgstr "服务器心跳超时"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:514
+msgid "Server port"
+msgstr "服务器端口"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:26
+msgid "Server rejected authentication"
+msgstr "服务器拒绝认证"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:28
+msgid "Server rejected heartbeat"
+msgstr "服务器拒绝心跳"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:26
+msgid "Server rejected login"
+msgstr "服务器拒绝登录"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:32
+msgid "Service busy; please try again later"
+msgstr "服务正忙，请稍后重试"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:482
+msgid "Set request headers"
+msgstr "设置请求头"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:483
+msgid "Set response headers"
+msgstr "设置响应头"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:397
+msgid "Skip OIDC certificate verification (dangerous)"
+msgstr "OIDC 跳过证书验证（危险）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:44
+msgid "Some connections failed to apply; check the overview"
+msgstr "部分连接应用失败，请查看总览"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:49
+msgid "Some fields do not apply to the current type"
+msgstr "存在不适用于当前类型的字段"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Stable ID"
+msgstr "稳定 ID"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:204
+msgid "Start with a letter, use only letters, digits and underscores, and at most 64 characters; fixed after saving and used by child references."
+msgstr "以字母开头，仅含字母、数字、下划线，最多 64 位；保存后固定，用于子项引用。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:22
+msgid "Status collection is not enabled yet; restart this connection to enable it"
+msgstr "尚未启用状态采集，重启此连接后生效"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:22
+msgid "Status collector unavailable"
+msgstr "状态采集进程不可用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:24
+msgid "Status evidence has expired"
+msgstr "状态证据已过期"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:24
+msgid "Status record does not match the current process"
+msgstr "状态记录与当前进程不匹配"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:623
+msgid "Status unavailable; process and connection states cannot be determined."
+msgstr "状态不可用，无法判断进程或连接状态。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:622
+msgid "Status unavailable; process and connection states cannot be determined. %s"
+msgstr "状态不可用，无法判断进程或连接状态。%s"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:19
+msgid "Stopped"
+msgstr "已停止"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:433
+msgid "Structured status collection forces debug logging with colors disabled, overriding normal configuration values; this option is read-only. Raw logs and arbitrary log paths are not available."
+msgstr "当前服务的结构化状态采集强制使用 debug 并禁用颜色，覆盖普通配置生成值；本项只读。不开放原始日志或任意日志路径。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:564
+msgid "Subdomain"
+msgstr "子域名"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:566
+msgid "Subdomain must be a single domain label."
+msgstr "子域名只能填写单个域名标签。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Synchronization"
+msgstr "同步"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:641
+msgid "Synchronization state unknown"
+msgstr "同步状态未知"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:30
+msgid "Synchronized"
+msgstr "已同步"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:416
+msgid "TCP multiplexing"
+msgstr "TCP 多路复用"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:521
+msgid "TLS cannot be disabled for WSS. Enabling TLS does not imply certificate verification; server identity verification is not guaranteed without a trusted CA."
+msgstr "WSS 不允许关闭 TLS；启用 TLS 不等于已校验证书，未配置受信 CA 时不保证服务端身份验证。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:407
+msgid "TLS client certificate"
+msgstr "TLS 客户端证书"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:61
+msgid "TLS client certificate and private key must be provided together"
+msgstr "TLS 客户端证书与私钥必须成对填写"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:131
+msgid "TLS client certificate and private key must be provided together."
+msgstr "TLS 客户端证书与私钥必须成对填写。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:407
+msgid "TLS client private key"
+msgstr "TLS 客户端私钥"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:529
+msgid "TLS verification name"
+msgstr "TLS 校验名称"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:674
+msgid "Temporary action failed; check configuration, permissions and service status."
+msgstr "临时操作失败，请检查配置、权限和服务状态。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:647
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Temporary actions"
+msgstr "临时操作"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:632
+msgid "Temporary restart"
+msgstr "临时重启"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:632
+msgid "Temporary start"
+msgstr "临时启动"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:632
+msgid "Temporary stop"
+msgstr "临时停止"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:456
+msgid "The backend must support the selected protocol or connections may fail."
+msgstr "后端必须支持对应协议，否则连接可能失败。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:473
+msgid "The failure count in frpc 0.66.0 is cumulative and must not be treated as strictly consecutive failures. Failed checks unregister the proxy; it is registered again after recovery."
+msgstr "frpc 0.66.0 的失败计数存在累计行为，不应视为严格的连续失败次数。检查失败会撤销代理注册，恢复后重新注册。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:534
+msgid "The parent connection is referenced by stable ID. Changing type removes fields that no longer apply when saving."
+msgstr "所属连接引用稳定 ID。更改类型会在保存时删除旧类型不适用的字段。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:428
+msgid "The running service uses Debug with colors disabled for connection status collection; saved values are retained only for normal configuration generation. Raw logs are not written to disk or returned."
+msgstr "运行服务为连接状态采集固定使用 Debug 并禁用颜色；已有保存值保留，仅用于普通配置生成。原始日志不落盘或回传。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:246
+msgid "The stable ID of an existing item cannot be changed to avoid breaking child references."
+msgstr "已有条目的稳定 ID 不可修改，避免破坏子项引用。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:253
+msgid "This connection still has proxies or visitors; remove all its child items (including disabled items) first."
+msgstr "此连接仍有 Proxy 或 Visitor，请先删除其全部子项（包括禁用项）。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:69
+msgid "This field must use a UCI list"
+msgstr "此字段必须使用 UCI list"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:519
+msgid "Token (optional)"
+msgstr "Token（可留空）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:134
+msgid "Token must not be retained in OIDC mode."
+msgstr "OIDC 模式不能保留 Token。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:60
+msgid "Total annotation size exceeds the allowed limit"
+msgstr "注解总大小超过允许限制"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:425
+msgid "Trace/Debug may log payloads or network information. Logs remain under service control; arbitrary log paths and raw log browsing are not available."
+msgstr "Trace/Debug 可能记录业务载荷或网络信息。日志仍由服务受控处理，不开放任意日志路径或原始日志浏览。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:525
+msgid "Trusted CA file"
+msgstr "受信 CA 文件"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:420
+msgid "UDP packet size"
+msgstr "UDP 数据包大小"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:615
+msgid "Unable to read draft status; do not assume configuration has been committed or applied."
+msgstr "无法读取草稿状态，请勿假定配置已提交或已生效。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:41
+msgid "Unable to read process manager status"
+msgstr "无法读取进程管理状态"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:608
+msgid "Uncommitted configuration exists and has not been applied. Use Save & Apply on this page."
+msgstr "存在未提交配置，尚未生效。请使用本页“保存并应用”。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:608
+msgid "Uncommitted drafts and runtime synchronization are shown separately; the backend determines the synchronization state in the overview."
+msgstr "未提交草稿与运行同步状态分别显示；总览中的同步状态由后端判断。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Unknown"
+msgstr "未知"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:644
+msgid "Unknown status reason"
+msgstr "未知状态原因"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:34
+msgid "Unsupported action"
+msgstr "不支持的操作"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:53
+msgid "Unsupported client plugin"
+msgstr "不支持的客户端插件"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:52
+msgid "Unsupported configuration field"
+msgstr "存在不支持的配置字段"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:411
+msgid "Upstream proxy URL for connecting to frps"
+msgstr "连接 frps 的上游代理 URL"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:518
+msgid "User"
+msgstr "用户"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:544
+msgid "Username and password are required by default. SOCKS5/HTTP Basic client authentication is not encrypted; use STCP or a trusted network. Disabling authentication creates an anonymous proxy, which should not be exposed to the Internet; this page does not configure firewall access control."
+msgstr "默认要求用户名和密码；SOCKS5/HTTP Basic 的客户端认证本身不加密，建议通过 STCP 或可信网络访问。关闭后为匿名代理，不建议暴露公网；本页不会设置防火墙访问控制。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:158
+msgid "Username and password are required when plugin authentication is enabled (disabled items must also be complete)."
+msgstr "启用插件认证时必须填写用户名和密码（禁用项也必须完整）。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:646
+#: htdocs/luci-static/resources/view/frpc-multi.js:650
+msgid "Visitor"
+msgstr "Visitor"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:573
+msgid "Visitor (access services)"
+msgstr "Visitor（访问服务）"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:50
+msgid "Visitor listener conflict"
+msgstr "Visitor 监听冲突"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:577
+msgid "Visitor type"
+msgstr "访问类型"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:47
+msgid "WSS requires TLS"
+msgstr "WSS 必须启用 TLS"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:127
+#: htdocs/luci-static/resources/view/frpc-multi.js:523
+msgid "WSS requires TLS."
+msgstr "WSS 必须启用 TLS。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:23
+msgid "Waiting for client status evidence"
+msgstr "等待客户端状态证据"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:583
+msgid "Warning: a non-loopback address may allow other devices to access remote services; secret key verification does not provide access control for the local listener."
+msgstr "警告：非回环地址可能允许其他设备访问远端服务；密钥验证不等于本地监听有访问控制。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:195
+#: htdocs/luci-static/resources/view/frpc-multi.js:662
+msgid "Write permission denied."
+msgstr "没有写入权限。"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:33
+msgid "frpc configuration validation failed"
+msgstr "frpc 配置校验失败"

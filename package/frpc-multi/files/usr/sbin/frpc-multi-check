@@ -1,0 +1,35 @@
+#!/bin/sh
+
+set -eu
+umask 077
+export LC_ALL=C
+
+if [ "$#" -ne 0 ]; then
+	printf '%s\n' 'Usage: frpc-multi-check' >&2
+	exit 2
+fi
+
+if [ "$(/usr/bin/frpc --version 2>/dev/null)" != '0.66.0' ]; then
+	printf '%s\n' 'Unsupported frpc version; expected 0.66.0.' >&2
+	exit 1
+fi
+
+directory=$(mktemp -d /var/run/frpc-multi-check.XXXXXX) || exit 1
+trap 'rm -rf "$directory"' EXIT
+trap 'exit 1' HUP INT TERM
+
+/usr/bin/lua /usr/lib/lua/frpc_multi/check.lua "$directory"
+
+count=0
+for config in "$directory"/*.toml; do
+	[ -f "$config" ] || continue
+	# Native parser errors may contain credentials, so never forward their output.
+	if ! /usr/bin/frpc verify --strict-config -c "$config" >/dev/null 2>&1; then
+		id=${config##*/}
+		printf 'Native validation failed for connection %s.\n' "${id%.toml}" >&2
+		exit 1
+	fi
+	count=$((count + 1))
+done
+
+printf 'Configuration valid: %s enabled connection(s); no process started.\n' "$count"

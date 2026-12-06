@@ -1,0 +1,159 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v[0-9]*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Check release version
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          tag = os.environ["TAG"]
+          if not re.fullmatch(r"v\d+\.\d+\.\d+", tag):
+              raise SystemExit(f"Unsupported release tag: {tag}")
+
+          releases = []
+          for package in ("frpc-multi", "luci-app-frpc-multi"):
+              text = Path(f"package/{package}/Makefile").read_text()
+              version = re.search(r"^PKG_VERSION:=(.+)$", text, re.M)
+              release = re.search(r"^PKG_RELEASE:=(\d+)$", text, re.M)
+              if not version or version.group(1).strip() != tag[1:]:
+                  raise SystemExit(f"{package}: PKG_VERSION does not match {tag}")
+              if not release:
+                  raise SystemExit(f"{package}: invalid PKG_RELEASE")
+              releases.append(release.group(1))
+          if len(set(releases)) != 1:
+              raise SystemExit("Package PKG_RELEASE values do not match")
+          changelog = Path("CHANGELOG.md").read_text()
+          heading = rf"^## {re.escape(tag[1:])} - \d{{4}}-\d{{2}}-\d{{2}}$"
+          if not re.search(heading, changelog, re.M):
+              raise SystemExit("CHANGELOG.md must contain a dated release entry matching the tag")
+          PY
+
+      - name: Install host build dependencies
+        run: sudo apt-get update && sudo apt-get install -y gettext build-essential lua5.1
+
+      - name: Check out pinned LuCI host tools
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: openwrt/luci
+          ref: aa4865e8e6472d6ba68e541688065fc2235bbd83
+          path: .build/luci
+          sparse-checkout: modules/luci-base/src
+          persist-credentials: false
+
+      - name: Build po2lmo
+        run: |
+          make -C .build/luci/modules/luci-base/src po2lmo
+          echo "PO2LMO=$PWD/.build/luci/modules/luci-base/src/po2lmo" >> "$GITHUB_ENV"
+
+      - name: Check translation catalogs
+        run: |
+          msgfmt --check --check-format -o /dev/null package/luci-app-frpc-multi/po/zh_Hans/frpc-multi.po
+          msgcmp package/luci-app-frpc-multi/po/zh_Hans/frpc-multi.po package/luci-app-frpc-multi/po/templates/frpc-multi.pot
+          msgcmp --use-untranslated package/luci-app-frpc-multi/po/templates/frpc-multi.pot package/luci-app-frpc-multi/po/zh_Hans/frpc-multi.po
+
+      - name: Check production script syntax
+        run: |
+          node --check package/luci-app-frpc-multi/htdocs/luci-static/resources/view/frpc-multi.js
+          for script in package/frpc-multi/files/usr/lib/lua/frpc_multi/*.lua \
+            package/frpc-multi/files/usr/libexec/rpcd/frpc-multi; do
+            luac5.1 -p "$script"
+          done
+          for script in scripts/*.sh scripts/ipk-postinst scripts/ipk-prerm scripts/apk-postinst scripts/apk-prerm \
+            package/frpc-multi/files/etc/init.d/frpc-multi \
+            package/frpc-multi/files/usr/sbin/frpc-multi \
+            package/frpc-multi/files/usr/sbin/frpc-multi-check; do
+            sh -n "$script"
+          done
+
+      - name: Build IPK packages
+        run: |
+          export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"
+          mkdir -p bin/release
+          make ipk OUTPUT_DIR="$PWD/bin/release"
+
+      - name: Build APK packages
+        run: |
+          docker run --rm \
+            -v "$PWD:/src:ro" \
+            -v "$PWD/bin/release:/out" \
+            -w /src \
+            -e HOME=/work \
+            -e TMPDIR=/work/tmp \
+            -e SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)" \
+            alpine:3.23 sh -ec '
+              apk add --no-cache make coreutils findutils tar gzip fakeroot build-base gettext
+              mkdir -p /work/tmp
+              cp -R .build/luci/modules/luci-base/src /work/luci-src
+              # Rebuild all dependencies natively instead of reusing Ubuntu artifacts.
+              make -B -C /work/luci-src po2lmo
+              export PO2LMO=/work/luci-src/po2lmo
+              make apk OUTPUT_DIR=/out WORK_DIR=/work/build
+            '
+
+      - name: Generate and verify checksums
+        working-directory: bin/release
+        run: |
+          sha256sum -- *.ipk *.apk > SHA256SUMS
+          sha256sum --check SHA256SUMS
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: release-packages
+          path: |
+            bin/release/*.ipk
+            bin/release/*.apk
+            bin/release/SHA256SUMS
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: release-packages
+          path: release-assets
+
+      - name: Verify downloaded packages
+        working-directory: release-assets
+        run: sha256sum --check SHA256SUMS
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" release-assets/*.ipk release-assets/*.apk \
+            release-assets/SHA256SUMS \
+            --verify-tag \
+            --title "$TAG" \
+            --notes 'IPK and APK packages are unsigned. SHA256SUMS checks integrity, not publisher authenticity. Device compatibility and installation guidance: docs/installation.md at this release tag.' \
+            --generate-notes

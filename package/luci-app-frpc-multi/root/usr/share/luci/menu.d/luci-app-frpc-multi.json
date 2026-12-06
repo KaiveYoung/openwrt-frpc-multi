@@ -1,0 +1,14 @@
+{
+	"admin/services/frpc-multi": {
+		"title": "FRP Multi-Connection",
+		"order": 60,
+		"action": {
+			"type": "view",
+			"path": "frpc-multi"
+		},
+		"depends": {
+			"acl": [ "luci-app-frpc-multi" ],
+			"uci": { "frpc-multi": true }
+		}
+	}
+}

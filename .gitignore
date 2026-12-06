@@ -1,0 +1,34 @@
+# Local access records, credentials and runtime environment.
+/.ssh/
+/login
+/DESIGN.md
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local backups and diagnostic output may contain device secrets.
+/backups/
+*.bak
+*.orig
+*.log
+
+# Build output, test caches and editor state.
+/bin/
+/.build/
+*.ipk
+*.apk
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store

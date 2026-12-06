@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible problem (use a private channel for security vulnerabilities)
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Do not upload raw configuration, tokens, passwords, private keys, or sessions. For vulnerabilities, read SECURITY.md and do not disclose them publicly.
+  - type: input
+    id: version
+    attributes:
+      label: Project version
+      description: Source commit or versions of both packages
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OpenWrt release, architecture, and frpc, LuCI, rpcd, procd, and package manager versions. Do not paste the complete device configuration.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Steps and synthetic field values, without production addresses or authentication material.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: Report process, login, configuration synchronization, and actual application request results separately.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Check results
+      description: Error codes, redacted screenshots, and relevant checks; identify checks that were not performed.

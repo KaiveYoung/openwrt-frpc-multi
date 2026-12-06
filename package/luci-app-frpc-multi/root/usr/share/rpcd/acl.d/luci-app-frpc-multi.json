@@ -1,0 +1,13 @@
+{
+	"luci-app-frpc-multi": {
+		"description": "Manage only frpc-multi configuration and instances",
+		"read": {
+			"ubus": { "frpc-multi": [ "status" ] },
+			"uci": [ "frpc-multi" ]
+		},
+		"write": {
+			"ubus": { "frpc-multi": [ "apply", "action" ], "uci": [ "commit" ] },
+			"uci": [ "frpc-multi" ]
+		}
+	}
+}
