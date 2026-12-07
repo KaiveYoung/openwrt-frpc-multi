@@ -1050,6 +1050,18 @@ msgstr ""
 msgid "Temporary actions"
 msgstr ""
 
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Start"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Stop"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Restart"
+msgstr ""
+
 #: htdocs/luci-static/resources/view/frpc-multi.js:632
 msgid "Temporary restart"
 msgstr ""

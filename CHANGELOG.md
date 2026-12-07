@@ -2,6 +2,11 @@
 
 User-visible changes by source version, not a record of published releases. Release assets, when available, are listed in [GitHub Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases).
 
+## 0.3.1 - 2026-12-07
+
+- Shortened connection action buttons and kept them on one line, retaining temporary-action tooltips and accessible labels.
+- Added English and Simplified Chinese interface screenshots, README navigation, and a configuration model overview.
+
 ## 0.3.0 - 2026-12-06
 
 - Added English source UI strings and a separate `luci-i18n-frpc-multi-zh-cn` Simplified Chinese language package for SDK, IPK, and APK builds.

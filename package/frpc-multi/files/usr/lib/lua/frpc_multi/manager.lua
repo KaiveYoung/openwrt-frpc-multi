@@ -90,7 +90,7 @@ function M.new(platform)
                 connection_evidence = observed and observed.evidence == 'client_log' and 'client_log' or nil,
                 proxy_count = s.proxy_count, visitor_count = s.visitor_count}
         end
-        return {version = '0.3.0', servers = rows, enabled = global,
+        return {version = '0.3.1', servers = rows, enabled = global,
             error = (not instances or not collectors) and 'service_unavailable' or nil}
     end
 

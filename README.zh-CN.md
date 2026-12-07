@@ -6,7 +6,9 @@ OpenWrt 上的 frpc 多连接管理器，提供原生 LuCI 界面。多个服务
 
 使用上游 [frp](https://github.com/fatedier/frp)，不修改协议或二进制。本项目不是 frp 或 OpenWrt 的官方项目。
 
-源码仓库：[KaiveYoung/openwrt-frpc-multi](https://github.com/KaiveYoung/openwrt-frpc-multi)。从 [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases/tag/v0.3.0) 下载 **0.3.0** 安装包，或按下文从源码构建。
+源码仓库：[KaiveYoung/openwrt-frpc-multi](https://github.com/KaiveYoung/openwrt-frpc-multi)。从 [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases/tag/v0.3.1) 下载 **0.3.1** 安装包，或按下文从源码构建。
+
+[界面预览](#界面预览) · [快速开始](#快速开始) · [命令行](#命令行) · [文档](#文档)
 
 ## 功能
 
@@ -18,9 +20,38 @@ OpenWrt 上的 frpc 多连接管理器，提供原生 LuCI 界面。多个服务
 
 传输协议与 Proxy 类型分别选择，例如 WSS 可以承载 TCP Proxy。进程运行或登录成功不代表实际业务转发正常。
 
+## 界面预览
+
+以下展示启用简体中文语言包后的 LuCI 界面。截图通过本地预览中的真实 LuCI 表单生成，配置和状态均为虚构示例，并非在线路由器实况。实际主题与布局可能随固件而不同。
+
+**连接总览：** 分别查看进程、登录和配置同步状态，独立管理各个连接，并配置其 Proxy 与 Visitor。
+
+![LuCI 总览：两个连接的运行状态及 Proxy、Visitor 列表](docs/screenshots/overview.zh-CN.png)
+
+<details>
+<summary>查看连接与 Proxy 配置截图</summary>
+
+**服务器连接：** 设置稳定 ID、服务器地址、传输、认证与 TLS；高级页签提供更多连接选项。
+
+![LuCI 服务器连接表单中的传输与 TLS 设置](docs/screenshots/connection.zh-CN.png)
+
+**TCP Proxy：** 选择所属连接，将本地服务转发至远程端口。其他 Proxy 类型及内置客户端插件也在同一表单中选择。
+
+![LuCI TCP Proxy 表单：将本地 Web 服务转发至远程 18080 端口](docs/screenshots/proxy.zh-CN.png)
+
+</details>
+
+## 配置模型
+
+- **Connection（连接）：** 一个 frps 入口，拥有独立的传输、认证、TLS 设置及 frpc 进程。
+- **Proxy（提供服务）：** 发布本地 TCP/UDP 或 Web 服务，或通过 STCP/SUDP 提供私密访问。
+- **Visitor（访问服务）：** 通过本地监听端口访问远端 STCP/SUDP Proxy，默认仅监听 `127.0.0.1`。
+
+先创建连接，再为各个 Proxy 或 Visitor 选择所属连接的稳定 ID。支持的字段及示例见[配置参考](docs/configuration.md)。
+
 ## 环境要求
 
-版本 **0.3.0** 面向 **frpc 0.66.0**。检查器拒绝其他 frpc 版本，管理员应确保运行时二进制符合要求。项目不捆绑 frpc。
+版本 **0.3.1** 面向 **frpc 0.66.0**。检查器拒绝其他 frpc 版本，管理员应确保运行时二进制符合要求。项目不捆绑 frpc。
 
 需要 OpenWrt 的 procd/rpcd、Lua 5.1、UCI/ubus Lua 绑定、LuCI JSON/nixio 库、`flock` 及 LuCI JavaScript 表单。提供 opkg/IPK 和 apk/APKv3 格式包。`all`/`noarch` 架构标记不保证固件兼容。不保证兼容所有 OpenWrt 衍生版本、新版依赖或每项高级配置；SDK 构建和完整设备包生命周期尚未验证。
 
@@ -39,8 +70,8 @@ make
 对于 opkg 设备，传输匹配的 IPK 后，使用实际路径安装：
 
 ```sh
-opkg install /path/to/frpc-multi_0.3.0-1_all.ipk /path/to/luci-app-frpc-multi_0.3.0-1_all.ipk
-opkg install /path/to/luci-i18n-frpc-multi-zh-cn_0.3.0-1_all.ipk
+opkg install /path/to/frpc-multi_0.3.1-1_all.ipk /path/to/luci-app-frpc-multi_0.3.1-1_all.ipk
+opkg install /path/to/luci-i18n-frpc-multi-zh-cn_0.3.1-1_all.ipk
 ```
 
 语言包可选，随 LuCI 当前语言生效。APK 安装见安装指南。安装可能重载 rpcd。初始配置为空且默认禁用，不会导入或停用现有 FRP 服务。

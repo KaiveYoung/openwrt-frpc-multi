@@ -628,8 +628,10 @@ return view.extend({
 			// Drafts supply display names only; process, connection and sync states use the backend's committed snapshot.
 			var local = uci.get(config, s.server_id) || {};
 			var actions = ['start', 'stop', 'restart'].map(function(action, i) {
+				var title = [_('Temporary start'), _('Temporary stop'), _('Temporary restart')][i];
 				return E('button', { 'class': 'cbi-button', 'disabled': (self.map && self.map.readonly) || null,
-					'click': ui.createHandlerFn(self, 'runAction', s.server_id, action) }, [[_('Temporary start'), _('Temporary stop'), _('Temporary restart')][i]]);
+					'title': title, 'aria-label': title,
+					'click': ui.createHandlerFn(self, 'runAction', s.server_id, action) }, [[_('Start'), _('Stop'), _('Restart')][i]]);
 			});
 			var process = s.process_running === true ? _('Running') : s.process_running === false ? _('Not running') : _('Unknown');
 			if (s.process_running === true && Number.isInteger(s.pid) && s.pid > 0) process = _('%s (PID %s)').format(process, s.pid);
@@ -644,7 +646,9 @@ return view.extend({
 				s.last_error ? safeError(s.last_error) : connectionError || (s.connection_error ? _('Unknown status reason') : _('None'))];
 			return E('tr', { 'class': 'tr' }, cells.map(function(value, i) {
 				return E('td', { 'class': 'td', 'data-title': [_('Name'), _('Stable ID'), _('Process'), _('Connection'), _('Synchronization'), _('Proxy'), _('Visitor'), _('Error')][i] }, [String(value)]);
-			}).concat([E('td', { 'class': 'td', 'data-title': _('Temporary actions') }, actions)]));
+			}).concat([E('td', { 'class': 'td', 'data-title': _('Temporary actions') }, [
+				E('div', { 'style': 'display:inline-flex;gap:0.25em;white-space:nowrap' }, actions)
+			])]));
 		});
 		var table = E('table', { 'class': 'table' }, [E('tr', { 'class': 'tr table-titles' },
 			[_('Name'), _('Stable ID'), _('Process'), _('Connection'), _('Synchronization'), _('Proxy'), _('Visitor'), _('Error'), _('Temporary actions')].map(function(title) { return E('th', { 'class': 'th' }, [title]); }))].concat(rows));

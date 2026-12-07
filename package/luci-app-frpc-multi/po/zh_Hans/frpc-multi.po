@@ -1050,6 +1050,18 @@ msgstr "临时操作失败，请检查配置、权限和服务状态。"
 msgid "Temporary actions"
 msgstr "临时操作"
 
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Start"
+msgstr "启动"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Stop"
+msgstr "停止"
+
+#: htdocs/luci-static/resources/view/frpc-multi.js:634
+msgid "Restart"
+msgstr "重启"
+
 #: htdocs/luci-static/resources/view/frpc-multi.js:632
 msgid "Temporary restart"
 msgstr "临时重启"

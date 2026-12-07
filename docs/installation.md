@@ -1,6 +1,6 @@
 # Installation and Building
 
-Download version `0.3.0` from [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases/tag/v0.3.0), or build from source below. Package filenames in this guide reflect version `0.3.0`; publication is not a device-compatibility guarantee.
+Download version `0.3.1` from [Releases](https://github.com/KaiveYoung/openwrt-frpc-multi/releases/tag/v0.3.1), or build from source below. Package filenames in this guide reflect version `0.3.1`; publication is not a device-compatibility guarantee.
 
 ## Requirements
 
@@ -74,13 +74,13 @@ Back up existing configuration, packages, and user-supplied certificates in a re
 For opkg firmware:
 
 ```sh
-opkg install /path/to/frpc-multi_0.3.0-1_all.ipk /path/to/luci-app-frpc-multi_0.3.0-1_all.ipk
+opkg install /path/to/frpc-multi_0.3.1-1_all.ipk /path/to/luci-app-frpc-multi_0.3.1-1_all.ipk
 ```
 
 For apk firmware, local packages are unsigned by default:
 
 ```sh
-apk add --allow-untrusted /path/to/frpc-multi-0.3.0-r1.apk /path/to/luci-app-frpc-multi-0.3.0-r1.apk
+apk add --allow-untrusted /path/to/frpc-multi-0.3.1-r1.apk /path/to/luci-app-frpc-multi-0.3.1-r1.apk
 ```
 
 `--allow-untrusted` bypasses signature trust checks, not dependency checks. Use it only for reviewed local packages, never as a global default. For signed distribution, build with `APK_SIGN_KEY=/restricted/path/private-key.pem` and distribute the public key through a trusted channel. Keep private signing keys outside source and package output directories.
